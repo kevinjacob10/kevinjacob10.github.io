@@ -3311,6 +3311,16 @@ body {
     color: #333;
 }
 
+.role-details a {
+    color: #ef8376;
+    font-weight: 600;
+    border-bottom: 1px solid #ef8376;
+}
+.role-details a:hover {
+    color: #d9614f;
+    border-bottom-color: #d9614f;
+}
+
 /* Circuit Breakout background */
 #header.cb-hero {
     background: url("../../images/CircuitBreakoutDualPolarity/cb_06.jpg") center center / cover no-repeat;
