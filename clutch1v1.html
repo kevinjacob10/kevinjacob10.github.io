@@ -1,0 +1,298 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Clutch 1v1</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+
+<body class="no-sidebar is-preload">
+<div id="page-wrapper">
+
+    <!-- Header -->
+    <div id="header" class="clutch-hero">
+
+        <!-- Nav -->
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <!-- Cinematic Hero -->
+        <div class="inner">
+            <header>
+                <h1>Clutch 1v1</h1>
+                <p>
+                    Solo Developer · Game Designer &amp; Gameplay Programmer<br>
+                    Mobile 1v1 Basketball · Coming Soon on Android
+                </p>
+            </header>
+        </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="wrapper style1">
+        <div class="container">
+
+            <article>
+
+                <!-- Project Overview -->
+                <header class="major">
+                    <h2>Project Overview</h2>
+                </header>
+
+                <p>
+                    Clutch 1v1 is a 3D street basketball game for Android built around one-on-one duels:
+                    first to 11, make-it-take-it, no rebounds. It brings a console-style 1v1 feel to a phone,
+                    with timing-based shooting, skill moves, 20 dunk moves, a 24-match campaign across two arenas
+                    with boss opponents, and online ranked play.
+
+                    The core challenge is making every action work with one thumb on a touchscreen,
+                    keeping the game fair against an AI that plays with the same controls as the player,
+                    and shipping it as a solo developer with cloud saves, analytics, ads and in-app purchases.
+                </p>
+
+                <!-- Role Details -->
+                <section>
+                    <header>
+                        <h3>Role & Production Details</h3>
+                    </header>
+                <div class="role-details">
+                    <p>
+                        <strong>Role:</strong> Solo Developer | Game Design, Gameplay Programming, UI/UX, Systems<br>
+                        <strong>Engine:</strong> Unity 6 (C#, URP)<br>
+                        <strong>Platform:</strong> Android (Google Play), iOS planned<br>
+                        <strong>Team Size:</strong> 1 (KJ Studios Games)<br>
+                        <strong>Status:</strong> In closed testing on Google Play · Coming soon<br>
+                        <strong>Studio:</strong>
+                        <a href="https://kjstudios-games.github.io" target="_blank">
+                            KJ Studios Games
+                        </a>
+                    </p>
+                </div>
+                </section>
+
+                <!-- Contributions -->
+                <section>
+                    <header>
+                        <h3>My Contributions</h3>
+                    </header>
+
+                    <ul>
+                        <li>Designed phone-first controls where every action is one thumb or a simple gesture: stick-push sprinting, SHOOT, CROSS, STEP and FAKE on offense, and a single DEFEND button that is held for stance, dragged for a swipe steal or dragged up to block</li>
+                        <li>Built one input layer for touch, keyboard, gamepad, the AI and the online opponent, so every character is driven through the same interface</li>
+                        <li>Designed green-or-miss shooting with a timing meter, adding touchscreen forgiveness for the human player only so the AI is not weakened</li>
+                        <li>Separated style from ability: purchased dunks are cosmetic, dunking ability comes from the Finishing upgrade, and upgrades are ignored online so skill decides PvP</li>
+                        <li>Designed fair monetization: opt-in rewarded ads, light interstitial rules (never online, in the tutorial or in the first 24 hours) and a one-time Remove Ads purchase</li>
+                        <li>Built onboarding (starter pick, short tutorial, menu tour) with analytics funnel events to see where new players drop off</li>
+                    </ul>
+                </section>
+
+                <!-- Core Systems -->
+                <section>
+                    <header class="major">
+                        <h2>Core Systems</h2>
+                    </header>
+
+                    <div class="row">
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>Shooting, Dunks &amp; Animation</h4>
+                            <p>
+                                Shot timings measured straight from the animation files by a custom editor tool,
+                                which also builds the Animator. Twenty dunks with an IK pass that keeps the hands on
+                                the ball, a slow-motion dunk camera and procedural bumps with foot IK locking.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>AI Opponent &amp; Defense</h4>
+                            <p>
+                                An opponent brain that drives the same shooting, dribble and defense components
+                                as the player, with per-character profiles. Defense covers lockdown assist,
+                                lunge and swipe steals, blocks and chase-down blocks.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>Instant Replay &amp; Game Feel</h4>
+                            <p>
+                                Records every bone of both players and the ball, then replays highlight dunks and
+                                game-winners in slow motion from a broadcast camera. Hit-stop, camera shake, rim and
+                                net reactions, crowd audio and a "CLUTCH!" moment on the game-winner.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>Characters &amp; Progression</h4>
+                            <p>
+                                Twelve characters with per-character upgrades, a 24-match campaign across two
+                                arenas with bosses, daily challenges, a 7-day login streak and 27 achievements
+                                linked to Google Play Games.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>Online Play</h4>
+                            <p>
+                                Host-authoritative matches over Unity Relay, plus local Wi-Fi play. Quick match,
+                                private rooms and Elo-ranked play with tiers, along with rules that stop
+                                win-trading.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-12-mobile">
+                            <h4>Shipping It</h4>
+                            <p>
+                                Cloud save on Google Play Games that restores progress on a new phone, opt-in
+                                analytics and crash reporting, AdMob with Google's consent flow, Unity IAP, and the
+                                full Google Play release pipeline.
+                            </p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Problem Solving -->
+                <section>
+                    <header>
+                        <h3>Problem Solving: A Broken Screen on One Phone Model</h3>
+                    </header>
+                    <p>
+                        After "Tap to start", one phone model (Galaxy A35) drew the UI squeezed into the top-left
+                        and stretched twice as tall. I measured the distortion, which matched the phone's portrait
+                        size exactly, then decompiled the last working build and compared settings across eight
+                        versions. The cause was Vulkan's pre-transform rotation on that GPU combined with a resolution
+                        change on the character-select screen. Turning pre-transform off and restoring the original
+                        window settings fixed the A35 without affecting other phones.
+                    </p>
+                </section>
+
+            </article>
+
+        </div>
+    </div>
+ <!-- Gameplay Demonstration -->
+    <div class="wrapper style2">
+    <div class="container">
+
+        <header class="major">
+            <h2>Gameplay Trailer</h2>
+        </header>
+
+     <div class="video-wrapper">
+    <video controls preload="metadata" poster="images/Clutch1v1/clutch_card.jpg">
+        <source src="images/Clutch1v1/clutch_trailer.mp4" type="video/mp4">
+    </video>
+</div>
+
+        </div>
+
+    </div>
+</div>
+
+    <!-- Gameplay Media -->
+    <div class="wrapper style3">
+        <div class="container">
+
+            <header class="major">
+                <h2>Gameplay Media</h2>
+            </header>
+
+            <div class="row">
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_01.jpg" alt="Hitting the game-winner">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_02.jpg" alt="Cinematic dunk camera">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_03.jpg" alt="Walk-out intro before a match">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_04.jpg" alt="Crossovers and step-backs">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_05.jpg" alt="Character shop">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_06.jpg" alt="Signature dunks shop">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_07.jpg" alt="Campaign mode">
+                    </span>
+                </div>
+
+                <div class="col-6 col-12-mobile">
+                    <span class="image fit project-media">
+                        <img src="images/Clutch1v1/clutch_08.jpg" alt="Victory screen with box score">
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+     <!-- Footer -->
+    <div id="footer">
+        <div class="container">
+            <section class="contact">
+                <header>
+                    <h3>Contact</h3>
+                </header>
+                <p>
+                    Email:<a href="mailto:kevjacob10@gmail.com">
+                    kevjacob10@gmail.com</a><br />
+                    <a href="https://linkedin.com/in/kevin-jacob-stanly" target="_blank">LinkedIn</a>
+                </p>
+            </section>
+
+            <div class="copyright">
+                <ul class="menu">
+                    <li>&copy; Kevin Jacob Stanly</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.dropotron.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
