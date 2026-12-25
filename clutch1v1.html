@@ -1,10 +1,16 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 <head>
-    <title>Clutch 1v1</title>
+    <title>Clutch 1v1 | Kevin Jacob Stanly</title>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Clutch 1v1: a 3D street basketball game for Android and iOS, made in Unity 6 by solo developer Kevin Jacob Stanly." />
+    <meta property="og:title" content="Clutch 1v1 | Kevin Jacob Stanly" />
+    <meta property="og:description" content="A 3D street basketball game for Android and iOS, made in Unity 6 by a solo developer." />
+    <meta property="og:image" content="https://kevinjacob10.github.io/images/Clutch1v1/clutch_card.jpg" />
+    <meta property="og:url" content="https://kevinjacob10.github.io/clutch1v1.html" />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/clutch.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
@@ -29,142 +35,187 @@
             <header>
                 <h1>Clutch 1v1</h1>
                 <p>
-                    Solo Developer · Game Designer &amp; Gameplay Programmer<br>
-                    Mobile 1v1 Basketball · Coming Soon on Android
+                    Solo Developer, Game Designer &amp; Gameplay Programmer<br>
+                    Coming Soon on Android and iOS
                 </p>
             </header>
         </div>
 
     </div>
 
-    <!-- Main Content -->
+    <!-- Overview -->
     <div class="wrapper style1">
         <div class="container">
-
             <article>
 
-                <!-- Project Overview -->
                 <header class="major">
                     <h2>Project Overview</h2>
                 </header>
 
                 <p>
-                    Clutch 1v1 is a 3D street basketball game for Android built around one-on-one duels:
-                    first to 11, make-it-take-it, no rebounds. It brings a console-style 1v1 feel to a phone,
-                    with timing-based shooting, skill moves, 20 dunk moves, a 24-match campaign across two arenas
-                    with boss opponents, and online ranked play.
-
-                    The core challenge is making every action work with one thumb on a touchscreen,
-                    keeping the game fair against an AI that plays with the same controls as the player,
-                    and shipping it as a solo developer with cloud saves, analytics, ads and in-app purchases.
+                    Clutch 1v1 is a 3D street basketball game for phones, built around one-on-one duels: first to 11,
+                    and if you score, you keep the ball. It has timing-based shooting, skill moves, 20 dunk moves,
+                    20 playable characters, a 24-match campaign and online ranked play. Every match is played on one
+                    of five street courts, drawn at random.
+                </p>
+                <p>
+                    The core challenge is making every action work with two thumbs on a touchscreen, keeping the game
+                    fair against an AI that plays with the same moves as the player, and shipping it as a solo developer.
                 </p>
 
-                <!-- Role Details -->
                 <section>
                     <header>
-                        <h3>Role & Production Details</h3>
+                        <h3>Role &amp; Production Details</h3>
                     </header>
-                <div class="role-details">
-                    <p>
-                        <strong>Role:</strong> Solo Developer | Game Design, Gameplay Programming, UI/UX, Systems<br>
-                        <strong>Engine:</strong> Unity 6 (C#, URP)<br>
-                        <strong>Platform:</strong> Android (Google Play), iOS planned<br>
-                        <strong>Team Size:</strong> 1 (KJ Studios Games)<br>
-                        <strong>Status:</strong> In closed testing on Google Play · Coming soon<br>
-                        <strong>Studio:</strong>
-                        <a href="https://kjstudios-games.github.io" target="_blank">
-                            KJ Studios Games
-                        </a>
-                    </p>
-                </div>
+                    <div class="role-details">
+                        <p>
+                            <strong>Role:</strong> Solo Developer | Game Design, Gameplay Programming, UI/UX, Systems<br>
+                            <strong>Engine:</strong> Unity 6 (C#, URP)<br>
+                            <strong>Platform:</strong> Android and iOS<br>
+                            <strong>Team Size:</strong> 1 (KJ Studios Games)<br>
+                            <strong>Status:</strong> Closed testing on Google Play finished, release coming soon<br>
+                            <strong>Game Website:</strong>
+                            <a href="https://kjstudios-games.github.io" target="_blank" rel="noopener">kjstudios-games.github.io</a>
+                        </p>
+                    </div>
                 </section>
 
-                <!-- Contributions -->
-                <section>
-                    <header>
-                        <h3>My Contributions</h3>
-                    </header>
+            </article>
+        </div>
+    </div>
 
+    <!-- Trailer -->
+    <div class="wrapper style2">
+        <div class="container">
+
+            <header class="major">
+                <h2>Gameplay Trailer</h2>
+            </header>
+
+            <div class="video-wrapper">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/85XR3Xizzmc?rel=0"
+                    title="Clutch 1v1 Gameplay Trailer"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="encrypted-media; picture-in-picture; fullscreen"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="clutch-note">Trailer not loading? <a href="https://youtu.be/85XR3Xizzmc" target="_blank" rel="noopener">Watch it on YouTube</a>.</p>
+
+        </div>
+    </div>
+
+    <!-- What I did -->
+    <div class="wrapper style1">
+        <div class="container">
+            <article>
+
+                <section>
+                    <header class="major">
+                        <h2>My Contributions</h2>
+                    </header>
                     <ul>
-                        <li>Designed phone-first controls where every action is one thumb or a simple gesture: stick-push sprinting, SHOOT, CROSS, STEP and FAKE on offense, and a single DEFEND button that is held for stance, dragged for a swipe steal or dragged up to block</li>
+                        <li>Designed phone-first controls: stick-push sprinting, SHOOT, CROSS, STEP and FAKE on offense, and a DEFEND button that is held for stance and dragged for a swipe steal</li>
                         <li>Built one input layer for touch, keyboard, gamepad, the AI and the online opponent, so every character is driven through the same interface</li>
                         <li>Designed green-or-miss shooting with a timing meter, adding touchscreen forgiveness for the human player only so the AI is not weakened</li>
+                        <li>Replaced the two indoor arenas with five street courts, drawn at random before each match, so games stop feeling the same</li>
                         <li>Separated style from ability: purchased dunks are cosmetic, dunking ability comes from the Finishing upgrade, and upgrades are ignored online so skill decides PvP</li>
                         <li>Designed fair monetization: opt-in rewarded ads, light interstitial rules (never online, in the tutorial or in the first 24 hours) and a one-time Remove Ads purchase</li>
                         <li>Built onboarding (starter pick, short tutorial, menu tour) with analytics funnel events to see where new players drop off</li>
                     </ul>
                 </section>
 
-                <!-- Core Systems -->
+                <section>
+                    <header class="major">
+                        <h2>Five Street Courts</h2>
+                    </header>
+                    <div class="clutch-courts">
+                        <figure>
+                            <img src="images/Clutch1v1/court_cage.jpg" width="960" height="540" alt="The Cage, a street court in Clutch 1v1" loading="lazy">
+                            <figcaption><strong>The Cage</strong>Brick, chain link, sunset</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/Clutch1v1/court_neon.jpg" width="960" height="540" alt="Neon Block, a street court in Clutch 1v1" loading="lazy">
+                            <figcaption><strong>Neon Block</strong>Shop signs after dark</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/Clutch1v1/court_beach.jpg" width="960" height="540" alt="The Boardwalk, a street court in Clutch 1v1" loading="lazy">
+                            <figcaption><strong>The Boardwalk</strong>Palm trees by the sea</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/Clutch1v1/court_rooftop.jpg" width="960" height="540" alt="The Rooftop, a street court in Clutch 1v1" loading="lazy">
+                            <figcaption><strong>The Rooftop</strong>Water towers and skyline</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/Clutch1v1/court_trackside.jpg" width="960" height="540" alt="Trackside, a street court in Clutch 1v1" loading="lazy">
+                            <figcaption><strong>Trackside</strong>Under the train line</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
                 <section>
                     <header class="major">
                         <h2>Core Systems</h2>
                     </header>
-
                     <div class="row">
-
                         <div class="col-4 col-12-mobile">
                             <h4>Shooting, Dunks &amp; Animation</h4>
-                            <p>
-                                Shot timings measured straight from the animation files by a custom editor tool,
-                                which also builds the Animator. Twenty dunks with an IK pass that keeps the hands on
-                                the ball, a slow-motion dunk camera and procedural bumps with foot IK locking.
-                            </p>
+                            <p>Shot timings are measured straight from the animation files by a custom editor tool, which also builds the Animator. Twenty dunks run through an IK pass that keeps the ball in the hand, with a slow-motion dunk camera and foot locking.</p>
                         </div>
-
                         <div class="col-4 col-12-mobile">
                             <h4>AI Opponent &amp; Defense</h4>
-                            <p>
-                                An opponent brain that drives the same shooting, dribble and defense components
-                                as the player, with per-character profiles. Defense covers lockdown assist,
-                                lunge and swipe steals, blocks and chase-down blocks.
-                            </p>
+                            <p>An opponent brain drives the same shooting, dribble and defense components as the player, with a profile per character. Defense covers lockdown stance, lunge and swipe steals, blocks and chase-down blocks.</p>
                         </div>
-
                         <div class="col-4 col-12-mobile">
                             <h4>Instant Replay &amp; Game Feel</h4>
-                            <p>
-                                Records every bone of both players and the ball, then replays highlight dunks and
-                                game-winners in slow motion from a broadcast camera. Hit-stop, camera shake, rim and
-                                net reactions, crowd audio and a "CLUTCH!" moment on the game-winner.
-                            </p>
+                            <p>Records every bone of both players and the ball, then replays highlight dunks and game-winners in slow motion from a broadcast camera. Hit-stop, camera shake, rim and net reactions and a crowd that reacts to the play.</p>
                         </div>
-
                         <div class="col-4 col-12-mobile">
                             <h4>Characters &amp; Progression</h4>
-                            <p>
-                                Twelve characters with per-character upgrades, a 24-match campaign across two
-                                arenas with bosses, daily challenges, a 7-day login streak and 27 achievements
-                                linked to Google Play Games.
-                            </p>
+                            <p>Twenty characters with upgrades, a 24-match campaign with four bosses, a shop for dunks, gear and style, daily challenges, a season pass and 27 achievements.</p>
                         </div>
-
                         <div class="col-4 col-12-mobile">
                             <h4>Online Play</h4>
-                            <p>
-                                Host-authoritative matches over Unity Relay, plus local Wi-Fi play. Quick match,
-                                private rooms and Elo-ranked play with tiers, along with rules that stop
-                                win-trading.
-                            </p>
+                            <p>Host-authoritative matches over Unity Relay, plus local Wi-Fi play. Quick match, private rooms and Elo-ranked play with a monthly leaderboard, friends, and rules that stop win-trading.</p>
                         </div>
-
                         <div class="col-4 col-12-mobile">
                             <h4>Shipping It</h4>
-                            <p>
-                                Cloud save on Google Play Games that restores progress on a new phone, opt-in
-                                analytics and crash reporting, AdMob with Google's consent flow, Unity IAP, and the
-                                full Google Play release pipeline.
-                            </p>
+                            <p>Cloud save that restores progress on a new phone, five languages, opt-in analytics and crash reporting, ads with Google's consent flow, in-app purchases and the full Google Play release process.</p>
                         </div>
-
                     </div>
                 </section>
 
-                <!-- Problem Solving -->
                 <section>
-                    <header>
-                        <h3>Problem Solving: A Broken Screen on One Phone Model</h3>
+                    <header class="major">
+                        <h2>Problem Solving</h2>
                     </header>
+
+                    <div class="clutch-case">
+                        <div>
+                            <h3>Dunks that react to the defender</h3>
+                            <p>
+                                Dunks used to play out the same way no matter what the defender did. Now the timing
+                                of the block decides. In time, and the dunk can be stopped. Too late, or no jump at all, and the
+                                defender is shoved back and stumbles for half a second. Online, the host makes the call and
+                                sends it to the other phone, so both players see the same play.
+                            </p>
+                        </div>
+                        <video controls muted loop playsinline preload="none" poster="images/Clutch1v1/clutch_dunk.jpg" width="1280" height="720" aria-label="Gameplay clip: a dunk over the defender on The Rooftop">
+                            <source src="images/Clutch1v1/clutch_dunk.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <h3>A perfect shot that said "slightly late"</h3>
+                    <p>
+                        In a playtest, one shot looked green on the meter but was called late. The cause was twofold. That
+                        animation is so quick (0.47 seconds) that its green window lasted only two to three frames, and after a late
+                        release the bar dropped back into the green, so a miss looked like a hit. I widened the window for
+                        quick shots, added a small grace period, and made the whole meter change color on a late release.
+                    </p>
+
+                    <h3>A broken screen on one phone model</h3>
                     <p>
                         After "Tap to start", one phone model (Galaxy A35) drew the UI squeezed into the top-left
                         and stretched twice as tall. I measured the distortion, which matched the phone's portrait
@@ -176,27 +227,8 @@
                 </section>
 
             </article>
-
         </div>
     </div>
- <!-- Gameplay Demonstration -->
-    <div class="wrapper style2">
-    <div class="container">
-
-        <header class="major">
-            <h2>Gameplay Trailer</h2>
-        </header>
-
-     <div class="video-wrapper">
-    <video controls preload="metadata" poster="images/Clutch1v1/clutch_card.jpg">
-        <source src="images/Clutch1v1/clutch_trailer.mp4" type="video/mp4">
-    </video>
-</div>
-
-        </div>
-
-    </div>
-</div>
 
     <!-- Gameplay Media -->
     <div class="wrapper style3">
@@ -207,54 +239,54 @@
             </header>
 
             <div class="row">
-                <div class="col-6 col-12-mobile">
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_01.jpg" alt="Hitting the game-winner">
+                        <img src="images/Clutch1v1/clutch_01.jpg" width="1280" height="720" alt="Dunking over the defender at Trackside" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>Dunking over the defender at Trackside</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_02.jpg" alt="Cinematic dunk camera">
+                        <img src="images/Clutch1v1/clutch_03.jpg" width="1280" height="720" alt="The shot meter: let go in the green" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>The shot meter: let go in the green</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_03.jpg" alt="Walk-out intro before a match">
+                        <img src="images/Clutch1v1/clutch_04.jpg" width="1280" height="720" alt="One on one at Neon Block" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>One on one at Neon Block</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_04.jpg" alt="Crossovers and step-backs">
+                        <img src="images/Clutch1v1/clutch_05.jpg" width="1280" height="720" alt="A crossover that drops the defender" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>A crossover that drops the defender</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_05.jpg" alt="Character shop">
+                        <img src="images/Clutch1v1/clutch_06.jpg" width="1280" height="720" alt="The shop with all 20 characters" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>The shop with all 20 characters</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_06.jpg" alt="Signature dunks shop">
+                        <img src="images/Clutch1v1/clutch_07.jpg" width="1280" height="720" alt="The campaign: 24 matches, four bosses" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>The campaign: 24 matches, four bosses</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_07.jpg" alt="Campaign mode">
+                        <img src="images/Clutch1v1/clutch_08.jpg" width="1280" height="720" alt="Online: quick match, private rooms and ranked" loading="lazy">
                     </span>
-                </div>
-
-                <div class="col-6 col-12-mobile">
+                    <figcaption>Online: quick match, private rooms and ranked</figcaption>
+                </figure>
+                <figure class="col-6 col-12-mobile clutch-shot">
                     <span class="image fit project-media">
-                        <img src="images/Clutch1v1/clutch_08.jpg" alt="Victory screen with box score">
+                        <img src="images/Clutch1v1/clutch_02.jpg" width="1280" height="720" alt="A poster dunk on The Rooftop" loading="lazy">
                     </span>
-                </div>
-
+                    <figcaption>A poster dunk on The Rooftop</figcaption>
+                </figure>
             </div>
 
         </div>
@@ -268,9 +300,9 @@
                     <h3>Contact</h3>
                 </header>
                 <p>
-                    Email:<a href="mailto:kevjacob10@gmail.com">
+                    Email: <a href="mailto:kevjacob10@gmail.com">
                     kevjacob10@gmail.com</a><br />
-                    <a href="https://linkedin.com/in/kevin-jacob-stanly" target="_blank">LinkedIn</a>
+                    <a href="https://linkedin.com/in/kevin-jacob-stanly" target="_blank" rel="noopener">LinkedIn</a>
                 </p>
             </section>
 
