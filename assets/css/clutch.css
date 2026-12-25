@@ -1,0 +1,42 @@
+/* Extras for the Clutch 1v1 page. Everything else comes from main.css. */
+
+article > section { margin-top: 3em; }
+article > section:first-child { margin-top: 0; }
+
+.clutch-note { margin: 1em 0 0; font-size: 0.95em; }
+
+/* five courts */
+.clutch-courts {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5em;
+}
+.clutch-courts figure { margin: 0; grid-column: span 2; }
+.clutch-courts figure:nth-child(-n+2) { grid-column: span 3; }
+.clutch-courts img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.clutch-courts figcaption,
+.clutch-shot figcaption { margin-top: 0.6em; line-height: 1.4; color: #444; }
+.clutch-courts strong { display: block; color: #2f2f2f; }
+
+/* problem solving */
+.clutch-case {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.5em;
+    align-items: center;
+    margin-bottom: 2.5em;
+}
+.clutch-case p { margin: 0; }
+.clutch-case video { display: block; width: 100%; height: auto; border-radius: 8px; background: #000; }
+
+/* screenshots */
+.clutch-shot .image { margin-bottom: 0; }
+.clutch-shot img { height: auto; }
+
+@media (max-width: 736px) {
+    .clutch-courts { grid-template-columns: 1fr; }
+    .clutch-courts figure,
+    .clutch-courts figure:nth-child(-n+2) { grid-column: auto; }
+    .clutch-case { grid-template-columns: 1fr; gap: 1.2em; }
+    .wrapper.style3 { padding-left: 12px; padding-right: 12px; }
+}
